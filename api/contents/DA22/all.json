@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-18T04:44:42.794998Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-18T04:43:55.282500Z",
+      "mimetype": null,
+      "name": "DA22.ipynb",
+      "path": "DA22/DA22.ipynb",
+      "size": 26329,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-18T04:44:42.794998Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-18T04:44:42.794998Z",
+  "mimetype": null,
+  "name": "DA22",
+  "path": "DA22",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
