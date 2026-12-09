@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-09T05:13:20.023305Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-09T05:12:40.994385Z",
+      "mimetype": null,
+      "name": "DA25.ipynb",
+      "path": "DA25/DA25.ipynb",
+      "size": 30049,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-09T05:13:20.023305Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-09T05:13:20.023305Z",
+  "mimetype": null,
+  "name": "DA25",
+  "path": "DA25",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
