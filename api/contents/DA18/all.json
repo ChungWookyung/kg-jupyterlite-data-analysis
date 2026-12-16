@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-09T05:13:20.020128Z",
+      "created": "2026-12-16T04:59:51.401808Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-09T05:12:40.992509Z",
+      "last_modified": "2026-12-16T04:59:07.401119Z",
       "mimetype": null,
       "name": "DA18.ipynb",
       "path": "DA18/DA18.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-09T05:13:20.020128Z",
+  "created": "2026-12-16T04:59:51.401808Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-09T05:13:20.020128Z",
+  "last_modified": "2026-12-16T04:59:51.401808Z",
   "mimetype": null,
   "name": "DA18",
   "path": "DA18",
